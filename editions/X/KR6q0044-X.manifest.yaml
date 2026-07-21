@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0044_000-X.yaml, hash: 'sha256:0654cc218daad50cf74876f1bf9117e533971ad31ef69e352e92f52d027c6359'}
+  - {seq: 0, filename: KR6q0044_000-X.yaml, hash: 'sha256:a009ece8adf7844cbc9d0d9bc4bb35cb6c23e41c0090a23b171ab9240fa28d8f'}
   - {seq: 1, filename: KR6q0044_001-X.yaml, hash: 'sha256:06b83c6a5acd4bd4726ddd7a48d4dd35c27f5f5243382319444843fbbfffcfb5'}
   - {seq: 2, filename: KR6q0044_002-X.yaml, hash: 'sha256:88d8ef8a191789292eddcd41f70fd7b1e2a77714a86a4fd636dc4c5cd33c4cdf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0044_000-X.markers.yaml, hash: 'sha256:6091e12e59c72c70ec76fcff68e24da25a366f213547a183203b3d1a596263fe'}
+  - {seq: 0, role: markers, filename: assets/KR6q0044_000-X.markers.yaml, hash: 'sha256:4695c5fe46fa126835e2a5177007af67a2fb5a4b2feafa7e54b195066886b5b9'}
   - {seq: 1, role: markers, filename: assets/KR6q0044_001-X.markers.yaml, hash: 'sha256:255dda3350b39c668d9169042d8a9a9af7eb5ecf79e1df8cfa154ae9a58c094e'}
   - {seq: 2, role: markers, filename: assets/KR6q0044_002-X.markers.yaml, hash: 'sha256:3ad3b4c3562d8ab4f748f7ce3be47ffdc92aaac9ccd2f12a55c4c3c7d5e676fe'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0044_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1606-A 建州弘釋錄序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0044_X_000-mulu-2
     span:
-    - front
+    - body
     - 628
     - 628
   label: No. 1606-B 敘弘釋錄
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0044_X_000-mulu-3
     span:
-    - front
+    - body
     - 876
     - 876
   label: No. 1606-C 建州弘釋錄敘
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0044_X_000-mulu-4
     span:
-    - front
+    - body
     - 1319
     - 1319
   label: 建州弘釋錄目錄
@@ -917,4 +917,4 @@ table_of_contents:
   label: No. 1606-F
   type: mulu
   level: 1
-hash: sha256:e73ec00e3c16f735b56b2c80ad5d8cd871c444c10d5605b2f3b27fca681fcbff
+hash: sha256:2b6b6acc49bea20f935381157dd25db88c379294500f3ee1e427cfaa165c9781
